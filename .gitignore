@@ -9,6 +9,7 @@
 .config/zed/
 .config/1Password/
 .config/op/
+.config/dataman/
 .DS_Store
 
 # Local Azure identifiers for ankored-firewall.sh
