@@ -24,7 +24,7 @@ brew install bat
 brew install tmux
 brew install sesh
 brew install worktrunk
-brew install scroll-reverser
+
 # helix LSPs (install via npm under asdf, not brew)
 npm install -g typescript-language-server typescript vscode-langservers-extracted@4.8
 
@@ -35,16 +35,12 @@ brew install --cask google-chrome
 brew install --cask karabiner-elements
 brew install --cask raycast
 brew install --cask ghostty
-brew install --cask fork
-brew install --cask shottr
+brew install --cask vorssaint
 
 # Claude Code — use the official installer (auto-updates, faster release cadence than brew)
 curl -fsSL https://claude.ai/install.sh | bash
 
 brew install --cask meetingbar
-brew install --cask alt-tab
-brew install --cask obsidian
-
 brew install --cask 1password
 brew install --cask slack
 brew install --cask zoom
