@@ -119,3 +119,12 @@ formatter = { command = 'npx', args = ["prettier", "--parser", "typescript"] }
 name = "json"
 auto-format = false
 formatter = { command = 'npx', args = ["prettier", "--parser", "json"] }
+
+[language-server.zk]
+command = "zk"
+args = ["lsp"]
+
+[[language]]
+name = "markdown"
+roots = [".zk"]
+language-servers = ["zk"]
