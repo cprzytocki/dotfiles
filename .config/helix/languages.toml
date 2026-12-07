@@ -40,22 +40,22 @@ args = [
 #   "/Users/chrisprzytocki/.cache/roslyn-ls-logs",
 # ]
 
-# These servers are npm globals installed under asdf's nodejs 22.18.0; pin that
+# These servers are npm globals installed under asdf's nodejs 24.22.1; pin that
 # version so their shims resolve regardless of what a repo's .tool-versions sets.
 [language-server.typescript-language-server]
-environment = { ASDF_NODEJS_VERSION = "22.18.0" }
+environment = { ASDF_NODEJS_VERSION = "24.22.1" }
 
 [language-server.vscode-eslint-language-server]
-environment = { ASDF_NODEJS_VERSION = "22.18.0" }
+environment = { ASDF_NODEJS_VERSION = "24.22.1" }
 
 [language-server.vscode-json-language-server]
-environment = { ASDF_NODEJS_VERSION = "22.18.0" }
+environment = { ASDF_NODEJS_VERSION = "24.22.1" }
 
 [language-server.vscode-css-language-server]
-environment = { ASDF_NODEJS_VERSION = "22.18.0" }
+environment = { ASDF_NODEJS_VERSION = "24.22.1" }
 
 [language-server.vscode-html-language-server]
-environment = { ASDF_NODEJS_VERSION = "22.18.0" }
+environment = { ASDF_NODEJS_VERSION = "24.22.1" }
 
 # # Analyzer scope must be fullSolution: compilation-end analyzers (e.g. the repo's
 # # ANK001 NavigationAccessAnalyzer) are skipped from live diagnostics at openFiles scope.
