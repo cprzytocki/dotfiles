@@ -10,6 +10,7 @@
 .config/1Password/
 .config/op/
 .config/dataman/
+.config/stack-inbox/
 .DS_Store
 
 # Local Azure identifiers for ankored-firewall.sh
