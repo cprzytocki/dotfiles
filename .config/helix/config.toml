@@ -33,6 +33,7 @@ X = ["extend_line_up", "extend_to_line_bounds"]
 C-u = ["half_page_up", "align_view_center"]
 C-d = ["half_page_down", "align_view_center"]
 D = "kill_to_line_end" 
+C-S-w = ":toggle-option soft-wrap.enable"
 
 # Stage the hunk under the cursor and jump to the next one, so walking a file is one key
 # per hunk. `-` unstages without moving, so a mis-stage is corrected in place.
@@ -112,6 +113,7 @@ U = [":write", ":sh git restore --staged %{file_path_absolute}"]
 [editor.file-picker]
 hidden = false # show hidden files as in starting with a dot
 git-global = false # show files hidden by git globally
+git-ignore = false # show files hidden by .gitignore, build output is hidden by ./ignore
 
 
 [editor.inline-diagnostics]
