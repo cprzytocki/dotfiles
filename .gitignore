@@ -25,3 +25,6 @@
 .config/herdr/.plugins.lock
 .config/herdr/plugins/github/
 .config/herdr/plugins/config/herdr-navigator/jump-back-workspace
+
+# Shell history
+.zhistory
